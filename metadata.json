@@ -1,0 +1,6 @@
+{
+  "name": "Tie Breaker",
+  "description": "AI-powered decision assistant providing Pros & Cons lists, Comparison Tables, SWOT Analyses, and weighted Tie-Breaker recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
